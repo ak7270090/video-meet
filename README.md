@@ -1,8 +1,14 @@
 # Video Meet
 
-Secured 3rd place among 350+ participants and won a $100 award at the 72-hour LNMHacks 5.0 hackathon. Built a real-time video meet platform with live audio transcription and AI-based grammatical feedback to improve communication during meetings.
+Web-based video meeting platform with real-time transcription, post-meeting summary, and per-participant grammar analysis.
 
-> Hackathon: [LNMHacks 5.0](https://lnmhacks.devfolio.co/overview) · Original repo: [ak7270090/huddle](https://github.com/ak7270090/huddle)
+> This is a hackathon project built for [LNMHacks 5.0](https://lnmhacks.devfolio.co/overview). Original hackathon repo: [ak7270090/huddle](https://github.com/ak7270090/huddle)
+
+## Award
+
+![LNMHacks 5.0 — Best Use of Huddle01 SDK](assets/certificate.png)
+
+**Winner — Best Use of Huddle01 SDK** at LNMHacks 5.0
 
 ## Screenshots
 
