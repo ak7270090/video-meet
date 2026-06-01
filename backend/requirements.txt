@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+sqlalchemy
+aiosqlite
+livekit
+livekit-api
+livekit-agents
+livekit-plugins-openai
+openai
+python-dotenv
